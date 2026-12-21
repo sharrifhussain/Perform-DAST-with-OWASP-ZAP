@@ -37,8 +37,7 @@ def add_security_headers(response):
     return response
 
 
-app.secret_key = os.environ.get("FLASK_SECRET_KEY")
-# Flask Secret Key
+# Flask Secret Key (provided through environment variable)
 app.secret_key = os.environ.get("FLASK_SECRET_KEY")
 
 # Session Cookie Security
