@@ -96,20 +96,24 @@ No High, Medium, or Low alerts were reported in this isolated scan.
 
 ## 7. Project Reports
 
-Reports are stored in the `reports/` directory.
+## 7. Project Reports
+
+All DAST scan reports and supporting evidence are stored in the `reports/` directory.
 
 | File | Description |
 |---|---|
-| `zap-before-fixes.json` | Earlier scan results |
-| `zap-final-alerts.json` | Previous alert export |
-| `zap-after-fixes-alerts.json` | Earlier post-fix alert export |
-| `zap-final-scan-alerts.json` | Previous scan export |
-| `zap-isolated-final-alerts.json` | Fresh isolated scan results |
-| `zap-final-report.html` | HTML scan report |
-| `spider-results.json` | Spider results |
-| `active-scan-status.json` | Previous scan status |
-| `active-scan-alerts.json` | Previous alert export |
+| `zap-before-fixes.json` | Baseline ZAP scan findings before security remediation. |
+| `zap-after-fixes-alerts.json` | ZAP alert export after code fixes. |
+| `zap-isolated-final-alerts.json` | Final isolated scan alert results. |
+| `zap-final-alerts.json` | Previous final alert export. |
+| `zap-final-scan-alerts.json` | Final scan alert data. |
+| `zap-final-report.html` | HTML report generated from the final ZAP scan. |
+| `zap-final-report.pdf` | PDF version of the final ZAP scan report. |
+| `spider-results.json` | Spider scan results. |
+| `active-scan-status.json` | Active scan execution status. |
+| `active-scan-alerts.json` | Active scan alert results. |
 
+The baseline and post-remediation JSON files support comparison of security findings before and after code changes.
 ## 8. Limitations and Recommendations
 
 - The assessment was performed in a local lab, not a production environment.
