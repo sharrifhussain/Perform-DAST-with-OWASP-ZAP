@@ -94,7 +94,6 @@ No High, Medium, or Low alerts were reported in this isolated scan.
 - The DOM-based XSS finding requires further browser-based investigation before it can be conclusively classified.
 - ZAP Site Tree presence does not independently prove that every endpoint received full active testing.
 
-## 7. Project Reports
 
 ## 7. Project Reports
 
