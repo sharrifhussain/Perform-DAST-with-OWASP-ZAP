@@ -55,18 +55,15 @@ The following security controls were implemented or verified:
 
 **Production note:** HTTPS must be configured and SESSION_COOKIE_SECURE enabled before production deployment.
 
-## 5. Manual Security Testing
-
+## 5.
 | Test | Result |
 |---|---|
 | SQL injection payload test | HTTP 200; no SQL error disclosed |
-| Reflected XSS payload test | Jinja autoescaping observed |
-| Login rate limiting | HTTP 429 after the configured limit |
-| Security headers | Five security headers observed |
-| Session cookie | HttpOnly and SameSite=Lax verified |
+| Reflected XSS payload test | Jinja autoescaping observed; input rendered as escaped text |
+| XSS before-fix evidence | `screenshots/reflected-xss-proof.png` |
+| XSS after-fix evidence | `screenshots/reflected-xss-fixed.png` |
+| SQL injection remediation evidence | `screenshots/sql-injection-fixed.png` |
 | DOM XSS source inspection | No matching JavaScript DOM sinks found in inspected application files |
-
-These tests provide evidence of the observed application behavior; they do not prove the complete absence of vulnerabilities.
 
 ## 6. OWASP ZAP Assessment
 
@@ -111,6 +108,9 @@ All DAST scan reports and supporting evidence are stored in the `reports/` direc
 | `spider-results.json` | Spider scan results. |
 | `active-scan-status.json` | Active scan execution status. |
 | `active-scan-alerts.json` | Active scan alert results. |
+| `screenshots/reflected-xss-proof.png` | Screenshot showing reflected XSS before remediation. |
+| `screenshots/reflected-xss-fixed.png` | Screenshot showing the post-fix XSS verification. |
+| `screenshots/sql-injection-fixed.png` | Screenshot documenting SQL injection remediation testing. |
 
 The baseline and post-remediation JSON files support comparison of security findings before and after code changes.
 ## 8. Limitations and Recommendations
