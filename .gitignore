@@ -1,0 +1,27 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database and backups
+lab.db
+lab.db-*
+*.db
+*.db.backup
+*.backup
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary files
+*.log
